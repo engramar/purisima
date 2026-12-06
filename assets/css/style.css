@@ -1,5 +1,5 @@
 /**
-* Template Name: Folio - v4.0.1
+* Based on the Folio template v4.0.1
 * Template URL: https://bootstrapmade.com/folio-bootstrap-portfolio-template/
 * Author: BootstrapMade.com
 * License: https://bootstrapmade.com/license/
@@ -37,8 +37,8 @@ h2 {
 }
 
 h4 {
-  color: #f4f4f4;
-  font-size: 20px;
+  color: #292929;
+  font-size: 14px;
   font-weight: 600;
 }
 
@@ -463,6 +463,18 @@ p {
   margin-bottom: 10px;
   text-transform: uppercase;
   color: #fff;
+}
+
+@media (max-width: 576px) {
+  .hero-content h1 {
+    font-size: 30px;
+  }
+}
+
+.hero-content h4 {
+  color: #f4f4f4;
+  font-size: 20px;
+  font-weight: 600;
 }
 
 .hero-content p {
